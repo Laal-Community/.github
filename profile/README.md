@@ -32,9 +32,16 @@
 
 ---
 
-## 🐆 به‌زودی: برفی
+## 🐆 برفی؛ حالا در دسترس
 
-برنامه‌نویسی و انگلیسی را با **برفی**، پلنگ برفی کوچک ما، یاد بگیرید: درس‌های کوتاه و بازی‌گونه به فارسی و پشتو. [دنبال کردن در گیت‌هاب](https://github.com/Laal-Community/barfi)
+برنامه‌نویسی، ساختار داده و انگلیسی را با **برفی**، پلنگ برفی کوچک ما، یاد بگیرید: ۴ دوره و ۱۵۷ درس کوتاه و بازی‌گونه به فارسی و پشتو، با راهنماهایی از کابل، مزار، قندهار و هرات.
+
+<p align="center">
+  <a href="https://laalcommunity.vercel.app/barfi"><strong>آشنایی با برفی</strong></a> ·
+  <a href="https://myappkhana.com/en/app/barfi">دانلود از اپ‌خانه (اندروید)</a> ·
+  <a href="https://barfiaf.vercel.app/">نسخهٔ وب (آیفون و همهٔ دستگاه‌ها)</a> ·
+  <a href="https://github.com/Laal-Community/barfi">کد در گیت‌هاب</a>
+</p>
 
 ---
 
@@ -46,6 +53,7 @@
 | [**میما مترجم**](https://github.com/Laal-Community/mima-translator) | ترجمهٔ انگلیسی، فارسی و پشتو به زبان تخصص شما. | [باز کن](https://mima-translator.vercel.app) |
 | [**زکات و عشر**](https://github.com/Laal-Community/zakat-ushr-calculator) | حساب زکات مال و عشر زراعت بر پایهٔ فقه حنفی. | [باز کن](https://laal-community.github.io/zakat-ushr-calculator/) |
 | [**پیمانه**](https://github.com/Laal-Community/paymana) | تبدیل سیر، من، جریب و گز به کیلوگرام، هکتار و متر. | [باز کن](https://laal-community.github.io/paymana/) |
+| [**خرچی**](https://github.com/Laal-Community/kharchi) | حساب سادهٔ خرچ و بودجهٔ شخصی به افغانی، با تاریخ هجری شمسی. | [باز کن](https://trykharchi.vercel.app/) |
 
 ## 🛠️ پروژه‌ها
 
@@ -54,11 +62,13 @@
 | [**طرح‌ساز**](https://github.com/Laal-Community/Tarhsaz) | ساخت پوستر متنی فارسی در مرورگر با خروجی PNG. | [طرح بساز](https://laal-community.github.io/Tarhsaz/) |
 | [**رسیدخوان**](https://github.com/Laal-Community/Rasid-Khan) | کالا وارد کنید و مجموع خرید و تخفیف را ببینید. | [حساب کن](https://laal-community.github.io/Rasid-Khan/) |
 | [**نقشه‌های SVG جهان**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [ببین](https://svg-world-maps.vercel.app/) |
+| [**واژه‌یاب**](https://github.com/Laal-Community/vajeyab) | نمونهٔ اولیهٔ فرهنگ فارسی افغانستان؛ داده‌هایش از مخزن واژه‌یاب می‌آید. | [جست‌وجو کن](https://laal-community.github.io/vajeyab/) |
+| [**سفارش‌یار**](https://github.com/Laal-Community/sefarish-yar) | ربات تلگرام برای گرفتن سفارش دکان‌های کوچک، به فارسی و پشتو. | [ببین](https://github.com/Laal-Community/sefarish-yar) |
 | [**آغازگر**](https://github.com/Laal-Community/starter) | قالب یک‌دست برای شروع پروژه‌های لعل. | [شروع کن](https://github.com/Laal-Community/starter) |
 
 ## 📊 دیتاست‌ها
 
-داده‌های ساختاریافته و رایگان دربارهٔ افغانستان؛ مستقیم دانلود کنید یا از طریق API استفاده کنید.
+داده‌های ساختاریافته دربارهٔ افغانستان و زبان‌هایش؛ مستقیم دانلود کنید یا از طریق API استفاده کنید. [چرا دیتاست مهم است؟](https://laalcommunity.vercel.app/datasets)
 
 | دیتاست | توضیحات | مشاهده |
 | :--- | :--- | :---: |
@@ -67,6 +77,8 @@
 | [**تقویم هجری شمسی**](https://github.com/Laal-Community/dataset-solar-hijri-calendar) | ماه‌ها، روزها و فصل‌ها به سه زبان با تطبیق میلادی. | [مشاهده](https://laal-community.github.io/dataset-solar-hijri-calendar/) |
 | [**کدهای کشورها**](https://github.com/Laal-Community/dataset-country-codes) | نام کشورها به سه زبان، با کدهای ISO و کد تماس. | [مشاهده](https://laal-community.github.io/dataset-country-codes/) |
 | [**فارسی افغانستان و ایران**](https://github.com/Laal-Community/dataset-dari-persian-differences) | واژه‌ها و تلفظ‌هایی که در فارسی افغانستان و ایران فرق دارند، با منبع. | [مشاهده](https://laal-community.github.io/dataset-dari-persian-differences/) |
+| [**داده‌های واژه‌یاب**](https://github.com/Laal-Community/vajeyab-data) | ۵۱۲ مدخل پیش‌نویس فرهنگ فارسی افغانستان؛ هر واژه یک فایل JSON. | [مشاهده](https://github.com/Laal-Community/vajeyab-data) |
+| [**داده‌های نقشهٔ SVG**](https://github.com/Laal-Community/svg-world-maps-data) | فایل‌های خام ۲۱۱ نقشهٔ SVG برای کتابخانهٔ svg-world-maps. | [مشاهده](https://github.com/Laal-Community/svg-world-maps-data) |
 
 ---
 

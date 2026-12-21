@@ -34,7 +34,7 @@
 
 ## 🐆 برفی؛ حالا در دسترس
 
-برنامه‌نویسی، ساختار داده و انگلیسی را با **برفی**، پلنگ برفی کوچک ما، یاد بگیرید: ۴ دوره و ۱۵۷ درس کوتاه و بازی‌گونه به فارسی و پشتو، با راهنماهایی از کابل، مزار، قندهار و هرات.
+برنامه‌نویسی، ساختار داده و انگلیسی را با **برفی**، پلنگ برفی کوچک ما، یاد بگیرید: ۴ دوره و ۱۹۷ درس کوتاه و بازی‌گونه به فارسی و پشتو، حتی بدون انترنت، با راهنماهایی از کابل، مزار، قندهار و هرات. تازه: دورهٔ **A0 · انگلیسی از صفر** با الفبا و کلمه‌های اول، برای کسانی که از صفر شروع می‌کنند.
 
 <p align="center">
   <a href="https://laalcommunity.vercel.app/barfi"><strong>آشنایی با برفی</strong></a> ·
@@ -61,10 +61,18 @@
 | :--- | :--- | :---: |
 | [**طرح‌ساز**](https://github.com/Laal-Community/Tarhsaz) | ساخت پوستر متنی فارسی در مرورگر با خروجی PNG. | [طرح بساز](https://laal-community.github.io/Tarhsaz/) |
 | [**رسیدخوان**](https://github.com/Laal-Community/Rasid-Khan) | کالا وارد کنید و مجموع خرید و تخفیف را ببینید. | [حساب کن](https://laal-community.github.io/Rasid-Khan/) |
-| [**نقشه‌های SVG جهان**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [ببین](https://svg-world-maps.vercel.app/) |
 | [**واژه‌یاب**](https://github.com/Laal-Community/vajeyab) | نمونهٔ اولیهٔ فرهنگ فارسی افغانستان؛ داده‌هایش از مخزن واژه‌یاب می‌آید. | [جست‌وجو کن](https://laal-community.github.io/vajeyab/) |
 | [**سفارش‌یار**](https://github.com/Laal-Community/sefarish-yar) | ربات تلگرام برای گرفتن سفارش دکان‌های کوچک، به فارسی و پشتو. | [ببین](https://github.com/Laal-Community/sefarish-yar) |
 | [**آغازگر**](https://github.com/Laal-Community/starter) | قالب یک‌دست برای شروع پروژه‌های لعل. | [شروع کن](https://github.com/Laal-Community/starter) |
+
+## 📦 کتابخانه‌های npm
+
+بسته‌های جاوااسکریپت و تایپ‌اسکریپت برای برنامه‌نویس‌ها؛ با `npm install` نصب کنید.
+
+| بسته | توضیحات | مشاهده |
+| :--- | :--- | :---: |
+| [**afn-currency-text**](https://github.com/Laal-Community/afn-currency-text) | نوشتن مبلغ افغانی به حروف دری و پشتو برای فاکتور، بانک و اسناد رسمی؛ با «فقط/تمام»، تبدیل حروف به عدد، قالب‌بندی ؋ و عدد ترتیبی. | [npm](https://www.npmjs.com/package/afn-currency-text) |
+| [**svg-world-maps**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [npm](https://www.npmjs.com/package/svg-world-maps) · [دمو](https://svg-world-maps.vercel.app/) |
 
 ## 📊 دیتاست‌ها
 

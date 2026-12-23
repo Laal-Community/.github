@@ -73,6 +73,8 @@
 | :--- | :--- | :---: |
 | [**afn-currency-text**](https://github.com/Laal-Community/afn-currency-text) | نوشتن مبلغ افغانی به حروف دری و پشتو برای فاکتور، بانک و اسناد رسمی؛ با «فقط/تمام»، تبدیل حروف به عدد، قالب‌بندی ؋ و عدد ترتیبی. | [npm](https://www.npmjs.com/package/afn-currency-text) |
 | [**svg-world-maps**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [npm](https://www.npmjs.com/package/svg-world-maps) · [دمو](https://svg-world-maps.vercel.app/) |
+| [**@laal/afghanistan-svg-map**](https://github.com/Laal-Community/afghanistan-svg-map) | نقشهٔ تعاملی SVG سی‌وچهار ولایت افغانستان برای جاوااسکریپت و React؛ نام‌های دری، پشتو و انگلیسی، رنگ‌بندی آماری، زوم و خروجی PNG. | [npm](https://www.npmjs.com/package/@laal/afghanistan-svg-map) · [دمو](https://laal-community.github.io/afghanistan-svg-map/) |
+| [**@laal/af-num-detector**](https://github.com/Laal-Community/af-num-detector) | تشخیص شرکت مخابراتی شماره‌های موبایل افغانستان و بانک کارت‌های افغان. | [npm](https://www.npmjs.com/package/@laal/af-num-detector) |
 
 ## 📊 دیتاست‌ها
 
@@ -85,6 +87,13 @@
 | [**تقویم هجری شمسی**](https://github.com/Laal-Community/dataset-solar-hijri-calendar) | ماه‌ها، روزها و فصل‌ها به سه زبان با تطبیق میلادی. | [مشاهده](https://laal-community.github.io/dataset-solar-hijri-calendar/) |
 | [**کدهای کشورها**](https://github.com/Laal-Community/dataset-country-codes) | نام کشورها به سه زبان، با کدهای ISO و کد تماس. | [مشاهده](https://laal-community.github.io/dataset-country-codes/) |
 | [**فارسی افغانستان و ایران**](https://github.com/Laal-Community/dataset-dari-persian-differences) | واژه‌ها و تلفظ‌هایی که در فارسی افغانستان و ایران فرق دارند، با منبع. | [مشاهده](https://laal-community.github.io/dataset-dari-persian-differences/) |
+| [**شهرها و قریه‌ها**](https://github.com/Laal-Community/dataset-afghanistan-cities-villages) | ۳۰٬۹۲۱ شهر و قریه با مختصات، ولایت و ولسوالی. | [مشاهده](https://laal-community.github.io/dataset-afghanistan-cities-villages/) |
+| [**واحدهای محلی**](https://github.com/Laal-Community/dataset-local-units) | سیر، من، خروار، جریب، بسوه و گز با معادل متریک و منبع. | [مشاهده](https://laal-community.github.io/dataset-local-units/) |
+| [**قاموس پښتو**](https://github.com/Laal-Community/dataset-pashto-dictionary) | ۱٬۵۵۵ واژهٔ پشتو با تلفظ لاتین، نوع دستوری و معنی دری و انگلیسی. | [مشاهده](https://laal-community.github.io/dataset-pashto-dictionary/) |
+| [**ضرب‌المثل‌ها و اصطلاحات**](https://github.com/Laal-Community/dataset-proverbs-idioms) | ۱٬۱۹۵ ضرب‌المثل و اصطلاح دری و پشتو با معنی ساده. | [مشاهده](https://github.com/Laal-Community/dataset-proverbs-idioms) |
+| [**املای دری**](https://github.com/Laal-Community/dataset-dari-spelling) | ۲۶۶ واژه با املای درست، غلط‌های رایج و هم‌آواها. | [مشاهده](https://laal-community.github.io/dataset-dari-spelling/) |
+| [**نام‌های اشخاص**](https://github.com/Laal-Community/dataset-names) | ۳۸۳ نام به دری، پشتو و لاتین با جنس و شکل‌های دیگر. | [مشاهده](https://laal-community.github.io/dataset-names/) |
+| [**شخصیت‌ها و رویدادهای تاریخی**](https://github.com/Laal-Community/dataset-history-figures) | ۳۶۷ شخصیت، دودمان، رویداد و مکان تاریخی به سه زبان. | [مشاهده](https://laal-community.github.io/dataset-history-figures/) |
 | [**داده‌های واژه‌یاب**](https://github.com/Laal-Community/vajeyab-data) | ۵۱۲ مدخل پیش‌نویس فرهنگ فارسی افغانستان؛ هر واژه یک فایل JSON. | [مشاهده](https://github.com/Laal-Community/vajeyab-data) |
 | [**داده‌های نقشهٔ SVG**](https://github.com/Laal-Community/svg-world-maps-data) | فایل‌های خام ۲۱۱ نقشهٔ SVG برای کتابخانهٔ svg-world-maps. | [مشاهده](https://github.com/Laal-Community/svg-world-maps-data) |
 

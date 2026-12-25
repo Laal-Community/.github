@@ -61,7 +61,7 @@
 | :--- | :--- | :---: |
 | [**طرح‌ساز**](https://github.com/Laal-Community/Tarhsaz) | ساخت پوستر متنی فارسی در مرورگر با خروجی PNG. | [طرح بساز](https://laal-community.github.io/Tarhsaz/) |
 | [**رسیدخوان**](https://github.com/Laal-Community/Rasid-Khan) | کالا وارد کنید و مجموع خرید و تخفیف را ببینید. | [حساب کن](https://laal-community.github.io/Rasid-Khan/) |
-| [**واژه‌یاب**](https://github.com/Laal-Community/vajeyab) | نمونهٔ اولیهٔ فرهنگ فارسی افغانستان؛ داده‌هایش از مخزن واژه‌یاب می‌آید. | [جست‌وجو کن](https://laal-community.github.io/vajeyab/) |
+| [**واژَکده**](https://github.com/Laal-Community/vajehkadeh) | نمونهٔ اولیهٔ فرهنگ فارسی افغانستان؛ داده‌هایش از مخزن داده‌های واژَکده می‌آید. | [جست‌وجو کن](https://laal-community.github.io/vajehkadeh/) |
 | [**سفارش‌یار**](https://github.com/Laal-Community/sefarish-yar) | ربات تلگرام برای گرفتن سفارش دکان‌های کوچک، به فارسی و پشتو. | [ببین](https://github.com/Laal-Community/sefarish-yar) |
 | [**آغازگر**](https://github.com/Laal-Community/starter) | قالب یک‌دست برای شروع پروژه‌های لعل. | [شروع کن](https://github.com/Laal-Community/starter) |
 
@@ -94,7 +94,7 @@
 | [**املای دری**](https://github.com/Laal-Community/dataset-dari-spelling) | ۲۶۶ واژه با املای درست، غلط‌های رایج و هم‌آواها. | [مشاهده](https://laal-community.github.io/dataset-dari-spelling/) |
 | [**نام‌های اشخاص**](https://github.com/Laal-Community/dataset-names) | ۳۸۳ نام به دری، پشتو و لاتین با جنس و شکل‌های دیگر. | [مشاهده](https://laal-community.github.io/dataset-names/) |
 | [**شخصیت‌ها و رویدادهای تاریخی**](https://github.com/Laal-Community/dataset-history-figures) | ۳۶۷ شخصیت، دودمان، رویداد و مکان تاریخی به سه زبان. | [مشاهده](https://laal-community.github.io/dataset-history-figures/) |
-| [**داده‌های واژه‌یاب**](https://github.com/Laal-Community/vajeyab-data) | ۵۱۲ مدخل پیش‌نویس فرهنگ فارسی افغانستان؛ هر واژه یک فایل JSON. | [مشاهده](https://github.com/Laal-Community/vajeyab-data) |
+| [**داده‌های واژَکده**](https://github.com/Laal-Community/vajeyab-data) | ۵۱۲ مدخل پیش‌نویس فرهنگ فارسی افغانستان؛ هر واژه یک فایل JSON. | [مشاهده](https://github.com/Laal-Community/vajeyab-data) |
 | [**داده‌های نقشهٔ SVG**](https://github.com/Laal-Community/svg-world-maps-data) | فایل‌های خام ۲۱۱ نقشهٔ SVG برای کتابخانهٔ svg-world-maps. | [مشاهده](https://github.com/Laal-Community/svg-world-maps-data) |
 
 ---

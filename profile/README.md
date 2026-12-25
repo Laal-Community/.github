@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://laalcommunity.vercel.app/"><img src="https://img.shields.io/badge/%D9%88%D8%B1%D9%88%D8%AF%20%D8%A8%D9%87%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%84%D8%B9%D9%84-C8102E?style=for-the-badge&logoColor=white" alt="ورود به سایت لعل"></a>
-  <a href="https://laalcommunity.vercel.app/ideas"><img src="https://img.shields.io/badge/%D8%A7%DB%8C%D8%AF%D9%87%E2%80%8C%D8%A7%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D9%81%D8%B1%D8%B3%D8%AA-7D0A24?style=for-the-badge" alt="ایده‌ات را بفرست"></a>
+  <a href="https://laalcommunity.vercel.app/"><img src="https://img.shields.io/badge/See%20the%20site-C8102E?style=for-the-badge&logoColor=white" alt="See the site"></a>
+  <a href="https://laalcommunity.vercel.app/ideas"><img src="https://img.shields.io/badge/Send%20your%20idea-7D0A24?style=for-the-badge" alt="Send your idea"></a>
 </p>
 
 ---
@@ -71,10 +71,10 @@
 
 | بسته | توضیحات | دانلود سال اخیر | مشاهده |
 | :--- | :--- | :---: | :---: |
-| [**afn-currency-text**](https://github.com/Laal-Community/afn-currency-text) | نوشتن مبلغ افغانی به حروف دری و پشتو برای فاکتور، بانک و اسناد رسمی؛ با «فقط/تمام»، تبدیل حروف به عدد، قالب‌بندی ؋ و عدد ترتیبی. | [![دانلود afn-currency-text در یک سال اخیر](https://img.shields.io/npm/dy/afn-currency-text?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/afn-currency-text) | [npm](https://www.npmjs.com/package/afn-currency-text) |
-| [**svg-world-maps**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [![دانلود svg-world-maps در یک سال اخیر](https://img.shields.io/npm/dy/svg-world-maps?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/svg-world-maps) | [npm](https://www.npmjs.com/package/svg-world-maps) · [دمو](https://svg-world-maps.vercel.app/) |
-| [**@laal/afghanistan-svg-map**](https://github.com/Laal-Community/afghanistan-svg-map) | نقشهٔ تعاملی SVG سی‌وچهار ولایت افغانستان برای جاوااسکریپت و React؛ نام‌های دری، پشتو و انگلیسی، رنگ‌بندی آماری، زوم و خروجی PNG. | [![دانلود @laal/afghanistan-svg-map در یک سال اخیر](https://img.shields.io/npm/dy/@laal/afghanistan-svg-map?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/@laal/afghanistan-svg-map) | [npm](https://www.npmjs.com/package/@laal/afghanistan-svg-map) · [دمو](https://laal-community.github.io/afghanistan-svg-map/) |
-| [**@laal/af-num-detector**](https://github.com/Laal-Community/af-num-detector) | تشخیص شرکت مخابراتی شماره‌های موبایل افغانستان و بانک کارت‌های افغان. | [![دانلود @laal/af-num-detector در یک سال اخیر](https://img.shields.io/npm/dy/@laal/af-num-detector?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/@laal/af-num-detector) | [npm](https://www.npmjs.com/package/@laal/af-num-detector) |
+| [**afn-currency-text**](https://github.com/Laal-Community/afn-currency-text) | نوشتن مبلغ افغانی به حروف دری و پشتو برای فاکتور، بانک و اسناد رسمی؛ با «فقط/تمام»، تبدیل حروف به عدد، قالب‌بندی ؋ و عدد ترتیبی. | [![دانلود afn-currency-text در یک سال اخیر](https://img.shields.io/npm/dy/afn-currency-text?label=downloads&color=C8102E)](https://www.npmjs.com/package/afn-currency-text) | [npm](https://www.npmjs.com/package/afn-currency-text) |
+| [**svg-world-maps**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [![دانلود svg-world-maps در یک سال اخیر](https://img.shields.io/npm/dy/svg-world-maps?label=downloads&color=C8102E)](https://www.npmjs.com/package/svg-world-maps) | [npm](https://www.npmjs.com/package/svg-world-maps) · [دمو](https://svg-world-maps.vercel.app/) |
+| [**@laal/afghanistan-svg-map**](https://github.com/Laal-Community/afghanistan-svg-map) | نقشهٔ تعاملی SVG سی‌وچهار ولایت افغانستان برای جاوااسکریپت و React؛ نام‌های دری، پشتو و انگلیسی، رنگ‌بندی آماری، زوم و خروجی PNG. | [![دانلود @laal/afghanistan-svg-map در یک سال اخیر](https://img.shields.io/npm/dy/@laal/afghanistan-svg-map?label=downloads&color=C8102E)](https://www.npmjs.com/package/@laal/afghanistan-svg-map) | [npm](https://www.npmjs.com/package/@laal/afghanistan-svg-map) · [دمو](https://laal-community.github.io/afghanistan-svg-map/) |
+| [**@laal/af-num-detector**](https://github.com/Laal-Community/af-num-detector) | تشخیص شرکت مخابراتی شماره‌های موبایل افغانستان و بانک کارت‌های افغان. | [![دانلود @laal/af-num-detector در یک سال اخیر](https://img.shields.io/npm/dy/@laal/af-num-detector?label=downloads&color=C8102E)](https://www.npmjs.com/package/@laal/af-num-detector) | [npm](https://www.npmjs.com/package/@laal/af-num-detector) |
 
 ## 📊 دیتاست‌ها
 

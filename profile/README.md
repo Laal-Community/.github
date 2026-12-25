@@ -69,12 +69,12 @@
 
 بسته‌های جاوااسکریپت و تایپ‌اسکریپت برای برنامه‌نویس‌ها؛ با `npm install` نصب کنید.
 
-| بسته | توضیحات | مشاهده |
-| :--- | :--- | :---: |
-| [**afn-currency-text**](https://github.com/Laal-Community/afn-currency-text) | نوشتن مبلغ افغانی به حروف دری و پشتو برای فاکتور، بانک و اسناد رسمی؛ با «فقط/تمام»، تبدیل حروف به عدد، قالب‌بندی ؋ و عدد ترتیبی. | [npm](https://www.npmjs.com/package/afn-currency-text) |
-| [**svg-world-maps**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [npm](https://www.npmjs.com/package/svg-world-maps) · [دمو](https://svg-world-maps.vercel.app/) |
-| [**@laal/afghanistan-svg-map**](https://github.com/Laal-Community/afghanistan-svg-map) | نقشهٔ تعاملی SVG سی‌وچهار ولایت افغانستان برای جاوااسکریپت و React؛ نام‌های دری، پشتو و انگلیسی، رنگ‌بندی آماری، زوم و خروجی PNG. | [npm](https://www.npmjs.com/package/@laal/afghanistan-svg-map) · [دمو](https://laal-community.github.io/afghanistan-svg-map/) |
-| [**@laal/af-num-detector**](https://github.com/Laal-Community/af-num-detector) | تشخیص شرکت مخابراتی شماره‌های موبایل افغانستان و بانک کارت‌های افغان. | [npm](https://www.npmjs.com/package/@laal/af-num-detector) |
+| بسته | توضیحات | دانلود سال اخیر | مشاهده |
+| :--- | :--- | :---: | :---: |
+| [**afn-currency-text**](https://github.com/Laal-Community/afn-currency-text) | نوشتن مبلغ افغانی به حروف دری و پشتو برای فاکتور، بانک و اسناد رسمی؛ با «فقط/تمام»، تبدیل حروف به عدد، قالب‌بندی ؋ و عدد ترتیبی. | [![دانلود afn-currency-text در یک سال اخیر](https://img.shields.io/npm/dy/afn-currency-text?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/afn-currency-text) | [npm](https://www.npmjs.com/package/afn-currency-text) |
+| [**svg-world-maps**](https://github.com/Laal-Community/svg-world-maps) | نقشه‌های SVG سبک و قابل شخصی‌سازی برای پروژه‌های جاوااسکریپت. | [![دانلود svg-world-maps در یک سال اخیر](https://img.shields.io/npm/dy/svg-world-maps?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/svg-world-maps) | [npm](https://www.npmjs.com/package/svg-world-maps) · [دمو](https://svg-world-maps.vercel.app/) |
+| [**@laal/afghanistan-svg-map**](https://github.com/Laal-Community/afghanistan-svg-map) | نقشهٔ تعاملی SVG سی‌وچهار ولایت افغانستان برای جاوااسکریپت و React؛ نام‌های دری، پشتو و انگلیسی، رنگ‌بندی آماری، زوم و خروجی PNG. | [![دانلود @laal/afghanistan-svg-map در یک سال اخیر](https://img.shields.io/npm/dy/@laal/afghanistan-svg-map?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/@laal/afghanistan-svg-map) | [npm](https://www.npmjs.com/package/@laal/afghanistan-svg-map) · [دمو](https://laal-community.github.io/afghanistan-svg-map/) |
+| [**@laal/af-num-detector**](https://github.com/Laal-Community/af-num-detector) | تشخیص شرکت مخابراتی شماره‌های موبایل افغانستان و بانک کارت‌های افغان. | [![دانلود @laal/af-num-detector در یک سال اخیر](https://img.shields.io/npm/dy/@laal/af-num-detector?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=C8102E)](https://www.npmjs.com/package/@laal/af-num-detector) | [npm](https://www.npmjs.com/package/@laal/af-num-detector) |
 
 ## 📊 دیتاست‌ها
 
